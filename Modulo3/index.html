@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museu Digital: Acervo e História Afro-Brasileira</title>
+
+    <link href="./css/bootstrap.min.css" rel="stylesheet">
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    
+    <style>
+        body { background-color: #F8F9FA; }
+        .bg-marrom { background-color: #4E342E !important; }
+        .text-ouro { color: #FFD700 !important; }
+        .btn-ouro { 
+            background-color: #FFD700; 
+            border-color: #FFD700; 
+            color: #4E342E;
+        }
+        .btn-ouro:hover {
+            background-color: #E6C200;
+            border-color: #E6C200;
+        }
+        .section-padding { padding: 60px 0; }
+        .footer-bg { background-color: #3E2723 !important; }
+        
+        .section-bg-dark-marrom { background-color: #3E2723; color: white; }
+        .section-bg-light-marrom { background-color: #6D4C41; color: white; }
+        .section-text-dark { color: #4E342E; }
+        .section-text-light { color: white; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-marrom sticky-top">
+        <div class="container">
+            <a class="navbar-brand text-ouro" href="#inicio" style="font-weight: bold;">MUSEU DIGITAL</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="#inicio">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#lei">Lei 10.639/03</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#missao">Criação e Missão</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#jornada">Jornada Histórica</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Museus e Acervo
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark bg-marrom" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="https://museuafrodigital.ufba.br/" target="_blank">Museu Afro Digital (UFBA)</a></li>
+                            <li><a class="dropdown-item" href="#acervo">Importância do Acervo</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#">Pesquisa</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contato">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="inicio">
+        <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel" style="max-height: 400px; overflow: hidden;">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="./img/1.jpeg" class="d-block w-100" alt="Imagem de boas-vindas do museu digital afro-brasileiro">
+                    <div class="carousel-caption" style="background-color: rgba(0, 0, 0, 0.5); padding: 20px;">
+                        <h5 class="text-ouro" style="font-size: 2em; font-weight: bold;">Bem-vindo(a)!</h5>
+                        <p>Explore a memória, cultura e história afro-brasileira. Nossa missão é preservar e divulgar este legado essencial.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="./img/2.jpeg" class="d-block w-100" alt="Imagem de acervo digital do Museu Afro Digital da UFBA">
+                    <div class="carousel-caption" style="background-color: rgba(0, 0, 0, 0.5); padding: 20px;">
+                        <h5 class="text-ouro" style="font-size: 2em; font-weight: bold;">Acesse o Acervo!</h5>
+                        <p>Conheça mais sobre a história e acervos digitais. Visite o <a href="https://museuafrodigital.ufba.br/" target="_blank" style="color: #FFD700; text-decoration: none;">Museu Afro Digital da UFBA</a>.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </header>
+
+    <section id="lei" class="section-padding section-bg-light-marrom">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center">
+                    <h2 class="mb-4 section-text-light">Lei Nº 10.639/03: Um Marco na Educação</h2>
+                    <p class="lead section-text-light">
+                        Esta lei tornou obrigatório o ensino da <strong>História e Cultura Afro-Brasileira e Africana</strong> em todas as escolas do país. Ela reconhece a importância da contribuição do povo negro na formação da sociedade brasileira.
+                    </p>
+                    <p class="section-text-light">
+                        A inclusão desse tema é fundamental para o combate ao racismo e para a construção de uma sociedade mais justa e plural. Saiba mais sobre sua aplicação e impacto.
+                    </p>
+                    <a href="#" class="btn btn-ouro mt-3">Ver Detalhes</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr style="border-top: 1px solid #FFD700; margin: 0;">
+
+    <section id="missao" class="section-padding section-bg-dark-marrom">
+        <div class="container">
+            <h2 class="text-center mb-5 section-text-light">💡 O Museu Digital: Criação, Missão e Desafios</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <p class="lead section-text-light">
+                        O <strong>Museu Digital de Memória Africana e Afro-Brasileira</strong> surge como uma intervenção crucial nas políticas culturais, reconhecendo a herança africana como um <strong>"bónus"</strong> e não um "ónus" histórico nacional.
+                    </p>
+                    <p class="section-text-light">
+                        Este é um <strong>projeto político e tecnológico</strong> com a missão de <strong>democratizar o conhecimento</strong> e superar o histórico de subfinanciamento de arquivos físicos no Sul Global, estabelecendo um recurso digital acessível a todos.
+                    </p>
+                    <ul class="list-unstyled section-text-light">
+                        <li class="mb-2"><span class="text-ouro" style="font-weight: bold;">➡️ Estratégias de Acervo:</span> O museu adota conceitos de <strong>repatriação e doação digital</strong> para adquirir e preservar materiais culturais <strong>tangíveis e intangíveis</strong> (documentos, gravações, etc.).</li>
+                        <li class="mb-2"><span class="text-ouro" style="font-weight: bold;">➡️ Desafios:</span> Enfrenta dilemas complexos, como os <strong>direitos de imagem</strong> e as questões de propriedade intelectual, buscando criar uma <strong>nova geopolítica do conhecimento</strong> que priorize a perspectiva Sul-Sul.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr style="border-top: 1px solid #FFD700; margin: 0;">
+
+    <section id="jornada" class="section-padding">
+        <div class="container">
+            <h2 class="text-center mb-5 section-text-dark">🌍 Jornada Histórica</h2>
+            <div class="row">
+                <div class="col-md-6 mb-4">
+                    <div class="p-4 border rounded" style="border-left: 5px solid #FFD700; background-color: #f0f0f0;">
+                        <h4 class="section-text-dark">Época Colonial e Escravidão</h4>
+                        <p class="section-text-dark">Período de chegada forçada de milhões de africanos, a base da economia e o início da resistência cultural através de formas como os quilombos.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="p-4 border rounded" style="border-left: 5px solid #FFD700; background-color: #f0f0f0;">
+                        <h4 class="section-text-dark">Abolição e Pós-Abolição</h4>
+                        <p class="section-text-dark">A Lei Áurea (1888) marcou o fim legal da escravidão, mas não garantiu integração social ou econômica, gerando as lutas contemporâneas.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="p-4 border rounded" style="border-left: 5px solid solid #FFD700; background-color: #f0f0f0;">
+                        <h4 class="section-text-dark">Cultura e Identidade</h4>
+                        <p class="section-text-dark">O florescimento de manifestações culturais como Candomblé, Samba, Capoeira e a influência na culinária e nas artes brasileiras.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 mb-4">
+                    <div class="p-4 border rounded" style="border-left: 5px solid #FFD700; background-color: #f0f0f0;">
+                        <h4 class="section-text-dark">Movimento Negro Contemporâneo</h4>
+                        <p class="section-text-dark">Organização por direitos civis, reconhecimento e o impacto na legislação educacional e nas políticas de inclusão (cotas, ações afirmativas).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <hr style="border-top: 1px solid #FFD700; margin: 0;">
+    
+    <section id="acervo" class="section-padding section-bg-dark-marrom">
+        <div class="container">
+            <h2 class="text-center mb-5 section-text-light">🏛️ O Papel dos Museus e Acervos</h2>
+            <p class="text-center lead section-text-light">
+                Museus e acervos digitais, como o Museu Afro Digital (UFBA), são pilares na preservação da memória. Eles garantem que os registros históricos e a narrativa da população afro-brasileira sejam acessíveis, combatendo o apagamento histórico.
+            </p>
+            <div class="text-center mt-4">
+                 <a href="https://museuafrodigital.ufba.br/" target="_blank" class="btn btn-lg btn-ouro">Visitar Museu Afro Digital</a>
+            </div>
+        </div>
+    </section>
+
+    <hr style="border-top: 1px solid #FFD700; margin: 0;">
+
+    <section id="contato" class="section-padding">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <h2 class="text-center mb-5 section-text-dark">✉️ Entre em Contato</h2>
+                    <p class="text-center section-text-dark">Envie uma mensagem, sugestão ou feedback para a nossa equipe.</p>
+
+                    <form>
+                        <div class="mb-3">
+                            <label for="nome" class="form-label section-text-dark">Nome:</label>
+                            <input type="text" class="form-control" id="nome" required style="border-color: #FFD700;">
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label section-text-dark">Email:</label>
+                            <input type="email" class="form-control" id="email" required style="border-color: #FFD700;">
+                        </div>
+                        <div class="mb-3">
+                            <label for="mensagem" class="form-label section-text-dark">Mensagem:</label>
+                            <textarea class="form-control" id="mensagem" rows="4" required style="border-color: #FFD700;"></textarea>
+                        </div>
+                        <div class="d-grid">
+                            <button type="submit" class="btn btn-ouro btn-lg">Enviar Mensagem</button>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-bg text-white mt-5 py-4">
+        <div class="container text-center">
+            <p class="mb-0">
+                © 2025 Museu Digital. | Projeto de Desenvolvimento para Internet.
+            </p>
+            <p class="mb-0 mt-2" style="font-size: 0.9em;">
+                Inspirado na importância da Lei 10.639/03 e na preservação da história afro-brasileira.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelector('form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Mensagem enviada com sucesso! Obrigado pelo seu contato.');
+            this.reset();
+        });
+    </script>
+
+</body>
+</html>
